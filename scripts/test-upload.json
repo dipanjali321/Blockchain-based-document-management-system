@@ -1,0 +1,7 @@
+{
+  "title": "Test Document",
+  "description": "Test upload functionality",
+  "fileBuffer": "dGVzdCBjb250ZW50IGRlc3QgdGVzdCBkb2N1ZW50",
+  "fileName": "test.txt",
+  "mimeType": "text/plain"
+}
